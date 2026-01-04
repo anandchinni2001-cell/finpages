@@ -27,9 +27,11 @@
               {
                 "glob": "**/*",
                 "input": "public"
-              }
+              },
+               "src/assets"
             ],
             "styles": [
+              "node_modules/@fortawesome/fontawesome-free/css/all.min.css",
               "src/styles.scss"
             ]
           },
@@ -85,14 +87,21 @@
               {
                 "glob": "**/*",
                 "input": "public"
-              }
+               
+              },
+               "src/assets"
+              
             ],
             "styles": [
+              "node_modules/@fortawesome/fontawesome-free/css/all.min.css",
               "src/styles.scss"
             ]
           }
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "e0b6b527-fe2a-47e1-9e73-ec9eca4b2333"
   }
 }

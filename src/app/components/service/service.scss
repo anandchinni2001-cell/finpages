@@ -1,0 +1,272 @@
+/* services-section.component.css */
+
+.section-wrapper {
+  padding: 5rem 0;
+  background-color: white;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.header-section {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.badge {
+  display: inline-block;
+  background-color: #ccfbf1;
+  color: #0f766e;
+  padding: 0.5rem 1.5rem;
+  border-radius: 9999px;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+}
+
+.main-title {
+  font-size: 2.25rem;
+  font-weight: 700;
+}
+
+.gradient-text {
+  background: linear-gradient(to right, #0d9488, #2563eb);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.services-container {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+.service-card {
+  background: linear-gradient(to bottom right, #f8fafc, #f0fdfa);
+  border-radius: 1.5rem;
+  overflow: hidden;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+  transition: all 0.5s ease;
+}
+
+.service-card:hover {
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.image-container {
+  height: 24rem;
+  overflow: hidden;
+}
+
+.service-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.service-card:hover .service-image {
+  transform: scale(1.1);
+}
+
+.content-container {
+  padding: 2rem;
+}
+
+.category {
+  font-size: 0.875rem;
+  color: #0d9488;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.service-title {
+  font-size: 1.875rem;
+  margin-bottom: 1.5rem;
+  background: linear-gradient(to right, #0d9488, #2563eb);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 700;
+}
+
+.service-description {
+  color: #374151;
+  margin-bottom: 1.5rem;
+  line-height: 1.75;
+}
+
+.service-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  color: #4b5563;
+}
+
+.meta-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.icon-heart {
+  color: #ef4444;
+  fill: #ef4444;
+  flex-shrink: 0;
+}
+
+.icon-teal {
+  color: #0d9488;
+  flex-shrink: 0;
+}
+
+.project-link {
+  color: #0d9488;
+  text-decoration: none;
+}
+
+.project-link:hover {
+  text-decoration: underline;
+}
+
+.meta-text {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.meta-label {
+  color: #6b7280;
+}
+
+.button-group {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.btn-primary {
+  background: linear-gradient(to right, #0d9488, #0891b2);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.75rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.btn-primary:hover {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.btn-secondary {
+  border: 2px solid #0d9488;
+  color: #0d9488;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.75rem;
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 500;
+}
+
+.btn-secondary:hover {
+  background-color: #f0fdfa;
+}
+
+.related-projects {
+  border-top: 1px solid #99f6e4;
+  padding: 2rem;
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+.related-title {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  color: #374151;
+  font-weight: 600;
+}
+
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.related-item {
+  text-align: center;
+}
+
+.related-category {
+  font-size: 0.875rem;
+  color: #0d9488;
+  text-transform: uppercase;
+  margin-bottom: 0.25rem;
+}
+
+.related-name {
+  color: #1f2937;
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+
+.related-client {
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+/* Tablet and Desktop */
+@media screen and (min-width: 768px) {
+  .main-title {
+    font-size: 3rem;
+  }
+
+  .service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .content-container {
+    padding: 3rem;
+  }
+
+  .service-title {
+    font-size: 2.25rem;
+  }
+
+  /* Order classes for alternating layout */
+  .order-1 {
+    order: 1;
+  }
+
+  .order-2 {
+    order: 2;
+  }
+
+  .order-1-desktop {
+    order: 1;
+  }
+
+  .order-2-desktop {
+    order: 2;
+  }
+
+  .related-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

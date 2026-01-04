@@ -1,0 +1,220 @@
+.nav-container{
+  display: flex;
+}
+
+
+header {
+  margin: -1%;
+  background: linear-gradient(to right, #0d9488, #0891b2, #2563eb);
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.container {
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.nav-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-shrink: 0;
+  padding-top: 2%;
+  padding-left: 2%;
+  padding-bottom: 2%;
+  padding-right: 2%;
+}
+
+.logo-box {
+  width: 3rem;
+  height: 3rem;
+  background-color: white;
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.logo-letter {
+  font-weight: 700;
+  font-size: 1.5rem;
+  background: linear-gradient(to right, #0d9488, #2563eb);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.logo-text {
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: white;
+}
+
+/* Desktop Navigation - Hidden on mobile by default */
+.desktop-nav a {
+  position: relative;
+  color: white;
+  text-decoration: none;
+  font-size: 22px;
+  padding-bottom: 6px;
+  transition: color 0.3s ease;
+}
+
+/* underline */
+.desktop-nav a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 3px;
+  background-color: #fde047; /* yellow */
+  transition: width 0.35s ease-in-out;
+}
+
+/* hover */
+.desktop-nav a:hover {
+  color: #fde047;
+}
+.desktop-nav a:hover::after {
+  width: 100%;
+}
+
+/* ACTIVE ROUTE (ALWAYS VISIBLE) */
+.desktop-nav a.active {
+  color: #fde047;
+}
+.desktop-nav a.active::after {
+  width: 100%;
+}
+
+.get-started-btn{
+    background:linear-gradient(to right, #ec4899, #f43f5e);;
+    border: none;
+    border-radius: 10px;
+    width: 16%;
+    height: 54px;
+    align-self: anchor-center;
+    font-weight: 500;
+    font-size: 18px;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.get-started-btn:hover{
+  background: linear-gradient(to right, #ec4899, #f43f5e);
+}
+
+/* Phone Section - Hidden on mobile by default */
+.phone-section {
+  display: none;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.phone-section svg {
+  color: white;
+  flex-shrink: 0;
+}
+
+.phone-number {
+  font-weight: 600;
+  color: white;
+  font-size: 1.125rem;
+  white-space: nowrap;
+}
+
+/* Mobile Menu Button - Shown by default */
+.mobile-menu-btn {
+  display: block;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 0.5rem;
+}
+
+.mobile-menu-btn:hover {
+  opacity: 0.8;
+}
+
+.mobile-menu-btn svg {
+  display: block;
+}
+
+/* Mobile Navigation */
+.mobile-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding-bottom: 1rem;
+}
+
+.mobile-nav a {
+  color: white;
+  text-decoration: none;
+  display: block;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  transition: color 0.3s ease;
+}
+
+.mobile-nav a:hover {
+  color: #fde047;
+}
+
+.mobile-phone {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding-top: 0.5rem;
+  color: white;
+}
+
+.mobile-phone svg {
+  color: white;
+}
+
+/* Tablet and Desktop - 1024px and above */
+@media screen and (min-width: 1024px) {
+  /* Show desktop nav */
+  .desktop-nav {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+  }
+  
+  /* Show phone section */
+  .phone-section {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+  
+  /* Hide mobile menu button */
+  .mobile-menu-btn {
+    display: none;
+  }
+  
+  /* Mobile nav should never show on desktop */
+  .mobile-nav {
+    display: none !important;
+  }
+}

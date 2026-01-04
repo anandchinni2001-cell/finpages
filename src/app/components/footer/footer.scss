@@ -1,0 +1,137 @@
+
+/* footer.component.css */
+
+.footer-wrapper {
+  background: linear-gradient(to right, #0f172a, #134e4a, #0f172a);
+  color: white;
+  padding-top: 4rem;
+  padding-bottom: 2rem;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.column-title {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  color: #67e8f9;
+  font-weight: 600;
+}
+
+.column-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.list-item {
+  color: #d1d5db;
+  font-size: 0.95rem;
+}
+
+.list-item a {
+  color: #d1d5db;
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  display: block;
+}
+
+.list-item a:hover {
+  color: #67e8f9;
+}
+
+.help-box {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: linear-gradient(to right, #0d9488, #0891b2);
+  padding: 1rem;
+  border-radius: 0.75rem;
+}
+
+.help-box svg {
+  flex-shrink: 0;
+  color: white;
+}
+
+.phone-number {
+  font-size: 1.25rem;
+  color: white;
+  font-weight: 500;
+}
+
+.footer-bottom {
+  border-top: 1px solid #115e59;
+  padding-top: 2rem;
+}
+
+.bottom-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  color: #9ca3af;
+  font-size: 0.95rem;
+}
+
+.copyright {
+  margin: 0;
+}
+
+.bottom-links {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.footer-link {
+  color: #9ca3af;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+  color: #67e8f9;
+}
+
+.separator {
+  color: #9ca3af;
+}
+
+/* Tablet view */
+@media screen and (min-width: 768px) {
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .bottom-content {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+/* Desktop view */
+@media screen and (min-width: 1024px) {
+  .footer-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
