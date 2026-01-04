@@ -76,7 +76,6 @@ header {
   transition: color 0.3s ease;
 }
 
-/* underline */
 .desktop-nav a::after {
   content: '';
   position: absolute;
@@ -84,11 +83,10 @@ header {
   bottom: 0;
   width: 0;
   height: 3px;
-  background-color: #fde047; /* yellow */
+  background-color: #fde047; 
   transition: width 0.35s ease-in-out;
 }
 
-/* hover */
 .desktop-nav a:hover {
   color: #fde047;
 }
@@ -96,7 +94,6 @@ header {
   width: 100%;
 }
 
-/* ACTIVE ROUTE (ALWAYS VISIBLE) */
 .desktop-nav a.active {
   color: #fde047;
 }
@@ -121,7 +118,6 @@ header {
   background: linear-gradient(to right, #ec4899, #f43f5e);
 }
 
-/* Phone Section - Hidden on mobile by default */
 .phone-section {
   display: none;
   align-items: center;
@@ -194,26 +190,22 @@ header {
 
 /* Tablet and Desktop - 1024px and above */
 @media screen and (min-width: 1024px) {
-  /* Show desktop nav */
   .desktop-nav {
     display: flex;
     align-items: center;
     gap: 2rem;
   }
   
-  /* Show phone section */
   .phone-section {
     display: flex;
     align-items: center;
     gap: 0.75rem;
   }
   
-  /* Hide mobile menu button */
   .mobile-menu-btn {
     display: none;
   }
   
-  /* Mobile nav should never show on desktop */
   .mobile-nav {
     display: none !important;
   }
