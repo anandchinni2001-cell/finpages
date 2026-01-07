@@ -7,5 +7,6 @@ import { Component } from '@angular/core';
   styleUrl: './about-us.scss',
 })
 export class AboutUs {
+  
 
 }

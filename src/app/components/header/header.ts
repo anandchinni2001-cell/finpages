@@ -37,6 +37,9 @@ export class Header {
     goToAbout() {
     this.router.navigate(['/about']);
   }
+    goToPricing() {
+    this.router.navigate(['/pricing']);
+  }
   activeSection: string = 'home';
 
   setActive(section: string) {
