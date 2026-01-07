@@ -15,21 +15,17 @@ export class Header {
 
 
 
-  isMenuOpen = false;
+isMenuOpen = false;
 
-  toggleMenu(): void {
-    this.isMenuOpen = !this.isMenuOpen;
-  }
-    formData = {
-    name: '',
-    email: '',
-    message: ''
-  };
+openMenu() {
+  this.isMenuOpen = true;
+}
 
-  onSubmit(): void {
-    console.log('Form submitted:', this.formData);
+closeMenu() {
+  this.isMenuOpen = false;
+}
 
-  }
+
 
     goToServices() {
     this.router.navigate(['/services']);

@@ -65,8 +65,10 @@ header {
   font-size: 1.5rem;
   color: white;
 }
+.desktop-nav {
+  display: none;
+}
 
-/* Desktop Navigation - Hidden on mobile by default */
 .desktop-nav a {
   position: relative;
   color: white;
@@ -187,9 +189,114 @@ header {
 .mobile-phone svg {
   color: white;
 }
+.nav-actions{
+  justify-content: space-between;
+   display: flex;
+    width: 80%;
+  }
+  /* Overlay */
+.menu-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.45);
+  z-index: 998;
+}
 
+/* Sidebar */
+.mobile-sidebar {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 280px;
+  height: 100vh;
+  background: linear-gradient(to bottom, #003366, #2563eb);
+  z-index: 999;
+  transition: right 0.35s ease-in-out;
+  box-shadow: -10px 0 30px rgba(0,0,0,0.3);
+  padding: 1rem;
+}
+
+.mobile-sidebar.open {
+  right: 0;
+}
+
+/* Header */
+.sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+/* Navigation */
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.sidebar-nav a {
+ position: relative;
+  color: white;
+  text-decoration: none;
+  font-size: 1.1rem;
+  padding-bottom: 4px;
+}
+
+.sidebar-nav a:hover {
+  color: #fde047;
+}
+.sidebar-nav a:active {
+  color: #fde047;
+    font-weight: 600;
+}
+.sidebar-nav a.active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 22%;
+  height: 3px;
+  background-color: #fde047;
+}
+
+
+/* CTA */
+.mobile-cta {
+  width: 100%;
+  margin-top: 1rem;
+}
+@media screen and (max-width: 1023px) {
+  .get-started-btn {
+    display: none; 
+  }
+}
 /* Tablet and Desktop - 1024px and above */
 @media screen and (min-width: 1024px) {
+    .mobile-sidebar,
+  .menu-overlay,
+  .mobile-menu-btn {
+    display: none;
+  }
+    .nav-actions {
+    width: 80%;
+  }
+
+
   .desktop-nav {
     display: flex;
     align-items: center;
